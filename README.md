@@ -32,3 +32,5 @@ I am a student and later intended to work remotely and travel a lot.
 
 ![Mukhammad Ali GitHub stats](https://github-readme-stats.vercel.app/api?username=mukhammadali&show_icons=true&theme=radical)
 
+![Mukhammad Ali GitHub stats](https://github-readme-stats.vercel.app/api?username=mukhammadali&count_private=true)
+
