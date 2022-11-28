@@ -30,5 +30,5 @@ I am a student and later intended to work remotely and travel a lot.
 ![Image](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 
-![Mukhammad Ali GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraghazra&show_icons=true&theme=radical)
+![Mukhammad Ali GitHub stats](https://github-readme-stats.vercel.app/api?username=mukhammadali&show_icons=true&theme=radical)
 
