@@ -28,7 +28,3 @@ I am a student and later intended to work remotely and travel a lot.
 ![Image](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Image](https://img.shields.io/badge/-Bootstrap-563D7C?style=for-the-badge&logo=bootstrap)
 ![Image](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
-
-<p align=center><img src="https://github-readme-stats.vercel.app/api?username=mukhammadali&show_icons=true&theme=radical" alt="mukhammadali"</p>
-
